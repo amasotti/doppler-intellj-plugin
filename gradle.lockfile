@@ -1,6 +1,7 @@
 # This is a Gradle generated file for dependency locking.
 # Manual edits can break the build and are not advised.
 # This file is expected to be part of source control.
+# To regenerate this file, run: ./gradlew :dependencies --write-locks
 bundledModule:fleet.andel:IU-261.22158.277=compileClasspath,intellijPlatformBundledPlugins,intellijPlatformDependencies,intellijPlatformTestBundledPlugins,intellijPlatformTestClasspath,intellijPlatformTestDependencies,testCompileClasspath
 bundledModule:fleet.bifurcan:IU-261.22158.277=compileClasspath,intellijPlatformBundledPlugins,intellijPlatformDependencies,intellijPlatformTestBundledPlugins,intellijPlatformTestClasspath,intellijPlatformTestDependencies,testCompileClasspath
 bundledModule:fleet.fastutil:IU-261.22158.277=compileClasspath,intellijPlatformBundledPlugins,intellijPlatformDependencies,intellijPlatformTestBundledPlugins,intellijPlatformTestClasspath,intellijPlatformTestDependencies,testCompileClasspath
@@ -237,7 +238,7 @@ org.hamcrest:hamcrest:2.2=intellijPlatformTestClasspath,intellijPlatformTestDepe
 org.jcommander:jcommander:1.85=detekt
 org.jetbrains.compose.hot-reload:hot-reload-agent:1.1.0-alpha03=composeHotReloadAgent
 org.jetbrains.intellij.deps:asm-all:9.6.1=intellijPlatformJavaCompiler
-org.jetbrains.intellij.plugins:verifier-cli:1.407=intellijPluginVerifier
+org.jetbrains.intellij.plugins:verifier-cli:1.408=intellijPluginVerifier
 org.jetbrains.kotlin:abi-tools-api:2.3.21=kotlinInternalAbiValidation
 org.jetbrains.kotlin:abi-tools:2.3.21=kotlinInternalAbiValidation
 org.jetbrains.kotlin:kotlin-build-tools-api:2.4.0=kotlinBuildToolsApiClasspath,kotlinCompilerClasspath,kotlinKlibCommonizerClasspath
